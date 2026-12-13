@@ -1,0 +1,22 @@
+{
+  "name": "van-eck-sequence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Van Eck's sequence (A181391) streamed to 10^10+ terms in Node with a Chaffin-style 6-byte packed hash, and to 10^8 in the browser. OEIS b-files and published claims rechecked. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "census": "node --max-old-space-size=4000 tools/census.mts",
+    "verify": "node tools/verify.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT"
+}

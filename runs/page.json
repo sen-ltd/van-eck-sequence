@@ -1,0 +1,808 @@
+{
+ "N": 1000000000,
+ "seconds": 151.048747375,
+ "mb": 896,
+ "dense": 33554432,
+ "hashSlots": 134217728,
+ "maxProbe": 59,
+ "hashed": 78226040,
+ "checkpoints": [
+  {
+   "n": 2,
+   "term": 0,
+   "zeros": 2,
+   "max": 0,
+   "mex": 1
+  },
+  {
+   "n": 4,
+   "term": 0,
+   "zeros": 3,
+   "max": 1,
+   "mex": 2
+  },
+  {
+   "n": 5,
+   "term": 2,
+   "zeros": 3,
+   "max": 2,
+   "mex": 2
+  },
+  {
+   "n": 8,
+   "term": 2,
+   "zeros": 4,
+   "max": 2,
+   "mex": 3
+  },
+  {
+   "n": 10,
+   "term": 6,
+   "zeros": 4,
+   "max": 6,
+   "mex": 3
+  },
+  {
+   "n": 16,
+   "term": 5,
+   "zeros": 6,
+   "max": 6,
+   "mex": 3
+  },
+  {
+   "n": 20,
+   "term": 3,
+   "zeros": 7,
+   "max": 6,
+   "mex": 3
+  },
+  {
+   "n": 32,
+   "term": 6,
+   "zeros": 10,
+   "max": 14,
+   "mex": 7
+  },
+  {
+   "n": 50,
+   "term": 3,
+   "zeros": 14,
+   "max": 17,
+   "mex": 7
+  },
+  {
+   "n": 64,
+   "term": 0,
+   "zeros": 18,
+   "max": 42,
+   "mex": 7
+  },
+  {
+   "n": 100,
+   "term": 6,
+   "zeros": 25,
+   "max": 56,
+   "mex": 10
+  },
+  {
+   "n": 128,
+   "term": 7,
+   "zeros": 31,
+   "max": 62,
+   "mex": 10
+  },
+  {
+   "n": 200,
+   "term": 0,
+   "zeros": 46,
+   "max": 131,
+   "mex": 22
+  },
+  {
+   "n": 256,
+   "term": 3,
+   "zeros": 58,
+   "max": 170,
+   "mex": 22
+  },
+  {
+   "n": 500,
+   "term": 4,
+   "zeros": 105,
+   "max": 367,
+   "mex": 35
+  },
+  {
+   "n": 512,
+   "term": 57,
+   "zeros": 107,
+   "max": 367,
+   "mex": 35
+  },
+  {
+   "n": 1000,
+   "term": 136,
+   "zeros": 198,
+   "max": 705,
+   "mex": 53
+  },
+  {
+   "n": 1024,
+   "term": 10,
+   "zeros": 202,
+   "max": 705,
+   "mex": 53
+  },
+  {
+   "n": 2000,
+   "term": 1,
+   "zeros": 373,
+   "max": 1605,
+   "mex": 74
+  },
+  {
+   "n": 2048,
+   "term": 648,
+   "zeros": 381,
+   "max": 1760,
+   "mex": 74
+  },
+  {
+   "n": 4096,
+   "term": 61,
+   "zeros": 736,
+   "max": 3451,
+   "mex": 127
+  },
+  {
+   "n": 5000,
+   "term": 402,
+   "zeros": 887,
+   "max": 4466,
+   "mex": 127
+  },
+  {
+   "n": 8192,
+   "term": 321,
+   "zeros": 1414,
+   "max": 7365,
+   "mex": 251
+  },
+  {
+   "n": 10000,
+   "term": 1,
+   "zeros": 1703,
+   "max": 9344,
+   "mex": 251
+  },
+  {
+   "n": 16384,
+   "term": 0,
+   "zeros": 2714,
+   "max": 14795,
+   "mex": 379
+  },
+  {
+   "n": 20000,
+   "term": 0,
+   "zeros": 3277,
+   "max": 18208,
+   "mex": 379
+  },
+  {
+   "n": 32768,
+   "term": 1,
+   "zeros": 5228,
+   "max": 30318,
+   "mex": 726
+  },
+  {
+   "n": 50000,
+   "term": 114,
+   "zeros": 7808,
+   "max": 44372,
+   "mex": 820
+  },
+  {
+   "n": 65536,
+   "term": 243,
+   "zeros": 10103,
+   "max": 60471,
+   "mex": 1095
+  },
+  {
+   "n": 100000,
+   "term": 2984,
+   "zeros": 15099,
+   "max": 96595,
+   "mex": 1594
+  },
+  {
+   "n": 131072,
+   "term": 8679,
+   "zeros": 19540,
+   "max": 123092,
+   "mex": 1673
+  },
+  {
+   "n": 200000,
+   "term": 58422,
+   "zeros": 29241,
+   "max": 185403,
+   "mex": 1908
+  },
+  {
+   "n": 262144,
+   "term": 99238,
+   "zeros": 37861,
+   "max": 249101,
+   "mex": 1908
+  },
+  {
+   "n": 500000,
+   "term": 7,
+   "zeros": 70253,
+   "max": 476806,
+   "mex": 5404
+  },
+  {
+   "n": 524288,
+   "term": 20683,
+   "zeros": 73524,
+   "max": 497330,
+   "mex": 5410
+  },
+  {
+   "n": 1000000,
+   "term": 34143,
+   "zeros": 136529,
+   "max": 950219,
+   "mex": 8756
+  },
+  {
+   "n": 1048576,
+   "term": 0,
+   "zeros": 142883,
+   "max": 1014748,
+   "mex": 8756
+  },
+  {
+   "n": 2000000,
+   "term": 0,
+   "zeros": 265607,
+   "max": 1973304,
+   "mex": 13923
+  },
+  {
+   "n": 2097152,
+   "term": 1720321,
+   "zeros": 278003,
+   "max": 2031316,
+   "mex": 16635
+  },
+  {
+   "n": 4194304,
+   "term": 0,
+   "zeros": 541420,
+   "max": 4073520,
+   "mex": 18088
+  },
+  {
+   "n": 5000000,
+   "term": 7,
+   "zeros": 641240,
+   "max": 4885431,
+   "mex": 31960
+  },
+  {
+   "n": 8388608,
+   "term": 9,
+   "zeros": 1055622,
+   "max": 8215654,
+   "mex": 41373
+  },
+  {
+   "n": 10000000,
+   "term": 663118,
+   "zeros": 1250523,
+   "max": 9819448,
+   "mex": 53791
+  },
+  {
+   "n": 16777216,
+   "term": 6,
+   "zeros": 2060314,
+   "max": 16424734,
+   "mex": 77443
+  },
+  {
+   "n": 20000000,
+   "term": 1,
+   "zeros": 2441345,
+   "max": 19600375,
+   "mex": 77443
+  },
+  {
+   "n": 33554432,
+   "term": 6794061,
+   "zeros": 4024946,
+   "max": 32839339,
+   "mex": 175557
+  },
+  {
+   "n": 50000000,
+   "term": 4943,
+   "zeros": 5918735,
+   "max": 49127546,
+   "mex": 246337
+  },
+  {
+   "n": 67108864,
+   "term": 7665,
+   "zeros": 7868245,
+   "max": 66324578,
+   "mex": 290413
+  },
+  {
+   "n": 100000000,
+   "term": 144952,
+   "zeros": 11576061,
+   "max": 98666316,
+   "mex": 295927
+  },
+  {
+   "n": 134217728,
+   "term": 242,
+   "zeros": 15393468,
+   "max": 131849289,
+   "mex": 484804
+  },
+  {
+   "n": 200000000,
+   "term": 18057,
+   "zeros": 22656539,
+   "max": 197737995,
+   "mex": 866017
+  },
+  {
+   "n": 268435456,
+   "term": 1,
+   "zeros": 30137089,
+   "max": 264320583,
+   "mex": 1048256
+  },
+  {
+   "n": 500000000,
+   "term": 844,
+   "zeros": 55098229,
+   "max": 494662248,
+   "mex": 1532710
+  },
+  {
+   "n": 536870912,
+   "term": 114,
+   "zeros": 59037183,
+   "max": 531764493,
+   "mex": 1532710
+  },
+  {
+   "n": 1000000000,
+   "term": 9,
+   "zeros": 107994997,
+   "max": 990503683,
+   "mex": 3288774
+  }
+ ],
+ "gapWindows": [
+  [
+   1000,
+   2000,
+   5.714285714285714
+  ],
+  [
+   2000,
+   5000,
+   5.836575875486381
+  ],
+  [
+   5000,
+   10000,
+   6.127450980392157
+  ],
+  [
+   10000,
+   20000,
+   6.353240152477763
+  ],
+  [
+   20000,
+   50000,
+   6.621054954756125
+  ],
+  [
+   50000,
+   100000,
+   6.857769853243725
+  ],
+  [
+   100000,
+   200000,
+   7.0711356243812755
+  ],
+  [
+   200000,
+   500000,
+   7.314932214961475
+  ],
+  [
+   500000,
+   1000000,
+   7.5442090651216125
+  ],
+  [
+   1000000,
+   2000000,
+   7.747253598599297
+  ],
+  [
+   2000000,
+   5000000,
+   7.986518756339299
+  ],
+  [
+   5000000,
+   10000000,
+   8.206367156149113
+  ],
+  [
+   10000000,
+   20000000,
+   8.397560676574669
+  ],
+  [
+   20000000,
+   50000000,
+   8.627160025191307
+  ],
+  [
+   50000000,
+   100000000,
+   8.838097716129493
+  ],
+  [
+   100000000,
+   200000000,
+   9.024881417570613
+  ],
+  [
+   200000000,
+   500000000,
+   9.24736041803001
+  ],
+  [
+   500000000,
+   1000000000,
+   9.452373347271426
+  ]
+ ],
+ "decades": [
+  {
+   "from": 1000,
+   "to": 10000,
+   "gap": 5.980066445182724,
+   "log10mid": 3.5
+  },
+  {
+   "from": 10000,
+   "to": 100000,
+   "gap": 6.718423409973126,
+   "log10mid": 4.5
+  },
+  {
+   "from": 100000,
+   "to": 1000000,
+   "gap": 7.411677509676357,
+   "log10mid": 5.5
+  },
+  {
+   "from": 1000000,
+   "to": 10000000,
+   "gap": 8.079038127673938,
+   "log10mid": 6.5
+  },
+  {
+   "from": 10000000,
+   "to": 100000000,
+   "gap": 8.716252848035618,
+   "log10mid": 7.5
+  },
+  {
+   "from": 100000000,
+   "to": 1000000000,
+   "gap": 9.33426604085322,
+   "log10mid": 8.5
+  }
+ ],
+ "oeis": [
+  {
+   "id": "A181391",
+   "what": "a(n)",
+   "checked": 100000,
+   "matched": 100000
+  },
+  {
+   "id": "A171911",
+   "what": "a(n) started at a(1) = 1",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171912",
+   "what": "a(n) started at a(1) = 2",
+   "checked": 89,
+   "matched": 89
+  },
+  {
+   "id": "A171913",
+   "what": "a(n) started at a(1) = 3",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171914",
+   "what": "a(n) started at a(1) = 4",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171915",
+   "what": "a(n) started at a(1) = 5",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171916",
+   "what": "a(n) started at a(1) = 6",
+   "checked": 91,
+   "matched": 91
+  },
+  {
+   "id": "A171917",
+   "what": "a(n) started at a(1) = 7",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171918",
+   "what": "a(n) started at a(1) = 8",
+   "checked": 92,
+   "matched": 92
+  },
+  {
+   "id": "A171865",
+   "what": "positions of 0",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171951",
+   "what": "positions of 1",
+   "checked": 2762,
+   "matched": 2762
+  },
+  {
+   "id": "A171952",
+   "what": "positions of 2",
+   "checked": 835,
+   "matched": 835
+  },
+  {
+   "id": "A171953",
+   "what": "positions of 3",
+   "checked": 143,
+   "matched": 143
+  },
+  {
+   "id": "A171954",
+   "what": "positions of 4",
+   "checked": 1035,
+   "matched": 1035
+  },
+  {
+   "id": "A171955",
+   "what": "positions of 5",
+   "checked": 4802,
+   "matched": 4802
+  },
+  {
+   "id": "A171956",
+   "what": "positions of 6",
+   "checked": 5453,
+   "matched": 5453
+  },
+  {
+   "id": "A171868",
+   "what": "gaps between consecutive 0s",
+   "checked": 15098,
+   "matched": 15098
+  },
+  {
+   "id": "A171889",
+   "what": "term after the n-th 0",
+   "checked": 15099,
+   "matched": 15099
+  },
+  {
+   "id": "A171896",
+   "what": "number of 0s among a(1..n)",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171897",
+   "what": "values in order of first appearance",
+   "checked": 1702,
+   "matched": 1702
+  },
+  {
+   "id": "A263652",
+   "what": "positions where a new value first appears",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171958",
+   "what": "first differences",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171862",
+   "what": "first position of n",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171863",
+   "what": "values that take a record time to appear",
+   "checked": 99,
+   "matched": 99,
+   "skipped": 116
+  },
+  {
+   "id": "A171864",
+   "what": "... and where they appear",
+   "checked": 99,
+   "matched": 99,
+   "skipped": 116
+  },
+  {
+   "id": "A171866",
+   "what": "records of a(n): values",
+   "checked": 2720,
+   "matched": 2720,
+   "skipped": 11088
+  },
+  {
+   "id": "A171867",
+   "what": "records of a(n): positions",
+   "checked": 2720,
+   "matched": 2720,
+   "skipped": 11088
+  },
+  {
+   "id": "A171887",
+   "what": "record gaps between 0s: index in A171868",
+   "checked": 19,
+   "matched": 19,
+   "skipped": 4
+  },
+  {
+   "id": "A171888",
+   "what": "record gaps between 0s: values",
+   "checked": 19,
+   "matched": 19,
+   "skipped": 4
+  },
+  {
+   "id": "A308721",
+   "what": "first (0, n) pair (0-based index)",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 2
+  },
+  {
+   "id": "A308782",
+   "what": "first (n, n) pair, index of the second n",
+   "checked": 1000,
+   "matched": 1000,
+   "note": "n = 1 can never repeat (proved); unknown entries are skipped"
+  },
+  {
+   "id": "A358168",
+   "what": "first n-digit value",
+   "checked": 9,
+   "matched": 9,
+   "skipped": 2
+  },
+  {
+   "id": "A358258",
+   "what": "first n-bit value",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 5
+  },
+  {
+   "id": "A358259",
+   "what": "... and its position",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 5
+  }
+ ],
+ "oeisChecked": 224249,
+ "extensions": {
+  "A171862": {
+   "from": 10001,
+   "to": 99999,
+   "note": "every n below the smallest missing value has a known first position"
+  },
+  "A308782": {
+   "from": 1000,
+   "to": 1504,
+   "note": "5325 of n < 65536 seen; n = 1505 first unseen"
+  }
+ },
+ "checks": [
+  {
+   "claim": "lim sup a(n)/n = 1 (conjecture i)",
+   "source": "Applegate & Sloane 2010; Sloane 2014",
+   "status": "note",
+   "detail": "1279 new records after n = 10^8, each between 0.9815·n and 0.9951·n (best a(711,007,452) = 707,526,686). Consistent, not a proof."
+  },
+  {
+   "claim": "gaps between 0s are about log10 n (conjecture ii)",
+   "source": "Sloane 2014",
+   "status": "note",
+   "detail": "mean gap per decade: 5.98, 6.72, 7.41, 8.08, 8.72, 9.33 for 10^3..10^9; it grows by 0.67, 0.64, 0.62 per decade, less than the 1 per decade of log10 n."
+  },
+  {
+   "claim": "every number eventually appears (conjecture iii)",
+   "source": "Sloane 2014",
+   "status": "note",
+   "detail": "smallest missing value at n = 1,000,000,000 is 3,288,774; 28,678 values below 10^7 still missing. It keeps climbing."
+  },
+  {
+   "claim": "infinitely many 0s (theorem)",
+   "source": "J. Ritsema van Eck 2010",
+   "status": "ok",
+   "detail": "107,994,997 zeros up to 1,000,000,000; the longest wait between two 0s was 29 terms."
+  },
+  {
+   "claim": "a(n) + a(n+1) < n; n − a(n) distinct over a(n) > 0; (x, x+1) only as (0, 1); (1, 1) never",
+   "source": "Ritsema van Eck, Rokicki (A181391)",
+   "status": "ok",
+   "detail": "all hold for n ≤ 2·10^5 (unit tests); they are theorems, the tests guard the engine."
+  },
+  {
+   "claim": "smallest pair (x, y) not seen by 3.18·10^11 is (268, 5)",
+   "source": "Rokicki 2019 (A181391)",
+   "status": "ok",
+   "detail": "(268, 5) is missing by n = 1,000,000,000 (it must be missing if the claim holds). With 1 ≤ x < 1024, 0 ≤ y < 1024 (impossible pairs excluded) we still miss 38,048 pairs; with y = 4 or 5 the first missing x are 116, 122, 132 and 92, 98, 117."
+  },
+  {
+   "claim": "smallest missing value 645,315,850 at 3.18·10^11 and 1,732,029,957 at 10^12; 90,689,534,032 zeros at 10^12",
+   "source": "Rokicki 2019; Chaffin 2019",
+   "status": "note",
+   "detail": "beyond our 1,000,000,000 terms (mex values shown on the chart for scale). But the overall mean gap n/zeros grows 7.324 → 7.997 → 8.639 → 9.260 at 10^6..10^9, i.e. +0.67, +0.64, +0.62 per decade. Chaffin's count gives 10^12 / 90,689,534,032 = 11.03 at 10^12: +0.59 per decade over the next three, so the increments keep shrinking slowly. Consistent."
+  }
+ ],
+ "maxGap": [
+  29,
+  851764847,
+  92411467
+ ],
+ "missingBelow1e7": 28678,
+ "missingPairs": 38048,
+ "pairMax": 1024
+}

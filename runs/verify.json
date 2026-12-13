@@ -1,0 +1,237 @@
+{
+ "N": 1000000000,
+ "smallRun": 200000,
+ "files": 34,
+ "rows": [
+  {
+   "id": "A181391",
+   "what": "a(n)",
+   "checked": 100000,
+   "matched": 100000
+  },
+  {
+   "id": "A171911",
+   "what": "a(n) started at a(1) = 1",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171912",
+   "what": "a(n) started at a(1) = 2",
+   "checked": 89,
+   "matched": 89
+  },
+  {
+   "id": "A171913",
+   "what": "a(n) started at a(1) = 3",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171914",
+   "what": "a(n) started at a(1) = 4",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171915",
+   "what": "a(n) started at a(1) = 5",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171916",
+   "what": "a(n) started at a(1) = 6",
+   "checked": 91,
+   "matched": 91
+  },
+  {
+   "id": "A171917",
+   "what": "a(n) started at a(1) = 7",
+   "checked": 90,
+   "matched": 90
+  },
+  {
+   "id": "A171918",
+   "what": "a(n) started at a(1) = 8",
+   "checked": 92,
+   "matched": 92
+  },
+  {
+   "id": "A171865",
+   "what": "positions of 0",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171951",
+   "what": "positions of 1",
+   "checked": 2762,
+   "matched": 2762
+  },
+  {
+   "id": "A171952",
+   "what": "positions of 2",
+   "checked": 835,
+   "matched": 835
+  },
+  {
+   "id": "A171953",
+   "what": "positions of 3",
+   "checked": 143,
+   "matched": 143
+  },
+  {
+   "id": "A171954",
+   "what": "positions of 4",
+   "checked": 1035,
+   "matched": 1035
+  },
+  {
+   "id": "A171955",
+   "what": "positions of 5",
+   "checked": 4802,
+   "matched": 4802
+  },
+  {
+   "id": "A171956",
+   "what": "positions of 6",
+   "checked": 5453,
+   "matched": 5453
+  },
+  {
+   "id": "A171868",
+   "what": "gaps between consecutive 0s",
+   "checked": 15098,
+   "matched": 15098
+  },
+  {
+   "id": "A171889",
+   "what": "term after the n-th 0",
+   "checked": 15099,
+   "matched": 15099
+  },
+  {
+   "id": "A171896",
+   "what": "number of 0s among a(1..n)",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171897",
+   "what": "values in order of first appearance",
+   "checked": 1702,
+   "matched": 1702
+  },
+  {
+   "id": "A263652",
+   "what": "positions where a new value first appears",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171958",
+   "what": "first differences",
+   "checked": 10000,
+   "matched": 10000
+  },
+  {
+   "id": "A171862",
+   "what": "first position of n",
+   "checked": 10001,
+   "matched": 10001
+  },
+  {
+   "id": "A171863",
+   "what": "values that take a record time to appear",
+   "checked": 99,
+   "matched": 99,
+   "skipped": 116
+  },
+  {
+   "id": "A171864",
+   "what": "... and where they appear",
+   "checked": 99,
+   "matched": 99,
+   "skipped": 116
+  },
+  {
+   "id": "A171866",
+   "what": "records of a(n): values",
+   "checked": 2720,
+   "matched": 2720,
+   "skipped": 11088
+  },
+  {
+   "id": "A171867",
+   "what": "records of a(n): positions",
+   "checked": 2720,
+   "matched": 2720,
+   "skipped": 11088
+  },
+  {
+   "id": "A171887",
+   "what": "record gaps between 0s: index in A171868",
+   "checked": 19,
+   "matched": 19,
+   "skipped": 4
+  },
+  {
+   "id": "A171888",
+   "what": "record gaps between 0s: values",
+   "checked": 19,
+   "matched": 19,
+   "skipped": 4
+  },
+  {
+   "id": "A308721",
+   "what": "first (0, n) pair (0-based index)",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 2
+  },
+  {
+   "id": "A308782",
+   "what": "first (n, n) pair, index of the second n",
+   "checked": 1000,
+   "matched": 1000,
+   "note": "n = 1 can never repeat (proved); unknown entries are skipped"
+  },
+  {
+   "id": "A358168",
+   "what": "first n-digit value",
+   "checked": 9,
+   "matched": 9,
+   "skipped": 2
+  },
+  {
+   "id": "A358258",
+   "what": "first n-bit value",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 5
+  },
+  {
+   "id": "A358259",
+   "what": "... and its position",
+   "checked": 30,
+   "matched": 30,
+   "skipped": 5
+  }
+ ],
+ "allMatch": true,
+ "checked": 224249,
+ "extensions": {
+  "A171862": {
+   "from": 10001,
+   "to": 99999,
+   "note": "every n below the smallest missing value has a known first position"
+  },
+  "A308782": {
+   "from": 1000,
+   "to": 1504,
+   "note": "5325 of n < 65536 seen; n = 1505 first unseen"
+  }
+ },
+ "date": "2026-12-13T23:40:51.823Z"
+}

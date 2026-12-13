@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Van Eck's sequence: "how long since I last saw you?", streamed with a 6-byte hash, OEIS rechecked</title>
+    <meta
+      name="description"
+      content="0, 0, 1, 0, 2, 0, 2, 2, 1, 6, 0, 5, … each term says how far back the previous term last appeared. Streamed to 10^9 terms in Node and 10^8 in the browser with a dense table plus a Chaffin-style packed hash; 30+ OEIS b-files rechecked and extended."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23e3b45f'%3E0,1%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Van Eck's sequence <span>"when did I last see you?"</span></h1>
+        <p class="sub">
+          <b>0, 0, 1, 0, 2, 0, 2, 2, 1, 6, 0, 5, 0, 2, 6, 5, 4, 0, …</b> (OEIS A181391). Look at the last term. If it
+          appeared before, the next term is how many steps back that was; if it is new, the next term is 0. It is proved
+          that 0 comes back forever, but not that every number eventually shows up, nor that the terms reach up to n
+          (lim sup a(n)/n = 1), nor that the 0s are about log<sub>10</sub> n apart.
+        </p>
+        <p class="sub" id="lede"></p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>the first 72 terms <span class="dim">— hover a term to see where it looked back</span></h3>
+          <div class="panel">
+            <div id="terms" class="terms"></div>
+            <div id="explain" class="dim">Each term is the distance from the previous term back to its last appearance.</div>
+          </div>
+
+          <h3>a(n) against n <span class="dim">— every term sits below the diagonal; the 0s form the floor</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">first <select id="scN"></select> terms</label>
+            </div>
+            <canvas id="scatter" width="1280" height="520" aria-label="scatter plot of a(n)"></canvas>
+            <p id="scNote" class="small dim"></p>
+          </div>
+
+          <h3>run it here <span class="dim">— dense table + packed hash in a Web Worker</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">up to n = <select id="runN"></select></label>
+              <button id="run" class="primary">Run</button>
+            </div>
+            <div id="runOut" class="dim">
+              Pick a size. Values below 2<sup>20</sup> go to a flat table; larger ones go to an open-addressing hash that
+              stores 6 bytes per value: the slot number already encodes the low bits of the value.
+            </div>
+            <div id="runStats" class="stats" hidden></div>
+          </div>
+
+          <h3>gaps between 0s <span class="dim">— mean gap in each window vs. log<sub>10</sub> n (Sloane's conjecture ii)</span></h3>
+          <div class="panel">
+            <canvas id="gaps" width="1280" height="360" aria-label="mean gap between zeros"></canvas>
+            <p id="gapNote" class="small dim"></p>
+          </div>
+
+          <h3>smallest missing value <span class="dim">— does every number show up? (conjecture iii)</span></h3>
+          <div class="panel">
+            <canvas id="mex" width="1280" height="360" aria-label="smallest value not yet seen"></canvas>
+            <p id="mexNote" class="small dim"></p>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>checkpoints <span class="dim">— Node run</span></h3>
+          <div class="panel"><div class="scroll"><table id="cpTable"></table></div></div>
+          <h3>OEIS b-files <span class="dim">— rechecked</span></h3>
+          <div class="panel"><div class="scroll"><table id="oeisTable"></table></div></div>
+          <h3>published claims <span class="dim">— rechecked</span></h3>
+          <div class="panel"><div id="checks" class="scroll"></div></div>
+        </div>
+      </div>
+
+      <footer>
+        Source, engine and data:
+        <a href="https://github.com/sen-ltd/van-eck-sequence">github.com/sen-ltd/van-eck-sequence</a> · MIT · SEN LLC
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
