@@ -102,3 +102,10 @@ node tools/page.mts    # writes runs/page.json and the extended b-files
 ## License
 
 MIT © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/van-eck-sequence/
+- 📝 記事: https://qiita.com/sen-ltd/items/f1c87cc8f0e49db86da9
+<!-- /sen-publish:links -->
